@@ -16,6 +16,6 @@
 7. Heroku API Key ve App Name unutmayın. Güncelleme için şarttır. [Bunu Asenada nasıl aldığınızı bildiğiniz](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum-(Eski)#botu-herokuya-deploy-etme) için geçiyorum.
 8. Deploy basalım ve biraz bekleyelim.
 9. Dyno açalım. [(Bilmiyorsan buraya bakabilirsin!)](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum-(Eski)#botu-herokuya-deploy-etme)
-10. Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz.
+10. Botunuz hazır! Komutlar hakkında bilgi almak için `.asena` yazabilirsiniz. Unutmayın bot hala betada hataları & istekler için [bana Telegram üzerinden](https://t.me/fusuf) ya da [Destek grubuna](https://t.me/asenasupport) yazabilirsiniz.
 
 ![](https://i.hizliresim.com/tojBQj.png)
