@@ -1,5 +1,6 @@
 **WhatsAsena nasıl kurulur?**
-1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. Eğer pcden yapıyorsanız; Powershell açıp `Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://get.scoop.sh')` kodunu yapıştıralım.
+1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. Eğer pcden yapıyorsanız; Powershell açıp `Set-ExecutionPolicy RemoteSigned -scope CurrentUser
+` ardından `Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://get.scoop.sh')` kodunu yapıştıralım.
 2. Kodlarımızı yapıştıralım;
     * Termux: `bash <(curl -L https://t.ly/qYqy)`
     * iOS: `apk update && apk add bash curl && curl -L -o whatsasena.sh https://t.ly/OtJ1 && chmod +x whatsasena.sh && bash whatsasena.sh`
