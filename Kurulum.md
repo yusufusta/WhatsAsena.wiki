@@ -1,10 +1,10 @@
 **WhatsAsena nasıl kurulur?**
-1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. Eğer pcden yapıyorsanız; Powershell yönetici olarak açalım.
+1. [Termux](https://play.google.com/store/apps/details?id=com.termux) veya [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) indirelim. Eğer pcden yapıyorsanız; Powershell **yönetici** olarak açalım.
 2. Kodlarımızı yapıştıralım;
     * Termux: `bash <(curl -L https://t.ly/qYqy)`
-    * iOS: `apk update && apk add bash curl && curl -L -o whatsasena.sh https://t.ly/OtJ1 && chmod +x whatsasena.sh && bash whatsasena.sh`
+    * iOS: **iOS desteği gelmedi.**
     * Windows 10: `Invoke-Expression (New-Object System.Net.WebClient).DownloadString('https://gitlab.com/Quiec/whatsasena/-/raw/master/windows.ps1')`
-3. Tüm işlemler sorunsuz olursa karşınıza bir QR kodu çıkacaktır, bu QR kodunu WhatsApp uygulamasında okutmamız gerekmektedir. İşlem ise çok basit;
+3. Eğer size Y/N gibi sorular sorursa hepsine Y yazın. Tüm işlemler sorunsuz olursa karşınıza bir QR kodu çıkacaktır, bu QR kodunu WhatsApp uygulamasında okutmamız gerekmektedir. İşlem ise çok basit;
     * WhatsApp'ı açalım.
     * Yukarıdaki üç noktaya tıklayalım.
     * WhatsApp Web seçelim.
