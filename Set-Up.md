@@ -13,7 +13,7 @@
 5. Click [This](https://github.com/Quiec/WhatsAsena) link and click the purple button.
 6. Paste the code you received into the `ASENA_SESSIONS` section.
     ![Asena Session](https://i.hizliresim.com/NT6br6.png)
-7. Don't forget Heroku API Key and App Name. Requires for update. [I'm passing this because you know how to get this from the `asena`](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum-(Eski)#botu-herokuya-deploy-etme)
+7. Don't forget Heroku API Key and App Name. Requires for update. And also language: for English must write `EN`. [I'm passing this because you know how to get this from the `asena`](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum-(Eski)#botu-herokuya-deploy-etme)
 8. Press the `Deploy` button and wait a little.
 9. Turn on Dyno. [(Click here if you don't know!)](https://github.com/Quiec/AsenaUserBot/wiki/Kurulum-(Eski)#botu-herokuya-deploy-etme)
 10. Your bot is ready! Type `.asena` to get information about commands. Don't forget, the bot still in beta. For errors and requests, you can write to me on [Telegram](https://t.me/fusuf) or [Our Support Group](https://t.me/asenasupport)
