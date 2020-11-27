@@ -1,3 +1,5 @@
-[https://github.com/Quiec/WhatsAsena/wiki/Kurulum](🇹🇷 Turkish)
-[https://github.com/Quiec/WhatsAsena/wiki/Set-Up](🇬🇧 English)
-[https://github.com/Quiec/WhatsAsena/wiki/Qurulum](🇦🇿 Azerbaycanca)
+[🇹🇷 Turkish](https://github.com/Quiec/WhatsAsena/wiki/Kurulum)
+
+[🇬🇧 English](https://github.com/Quiec/WhatsAsena/wiki/Set-Up)
+
+[🇦🇿 Azerbaycanca](https://github.com/Quiec/WhatsAsena/wiki/Qurulum)
